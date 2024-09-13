@@ -12,7 +12,7 @@ Bienvenido con Proyecto Tp-Combustible
 *  Es lo suficientemente chica para hacerse en una semana como mucho (no mas de 40hs)
 
 
-Tabla de riesgos 
+### Tabla de riesgos 
 
 | ID  | Descripción | Probabilidad | Impacto | Respuesta | Plan (si hiciera falta) | Responsable | Estado  |
 |-----|-------------|--------------|---------|-----------|-------------------------|-------------|---------|
